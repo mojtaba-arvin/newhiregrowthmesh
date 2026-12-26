@@ -5,6 +5,7 @@ This index describes the current product-documentation set and its intended use.
 | Document | Purpose |
 |---|---|
 | [README](../README.md) | Concise product entry point, intended users, boundaries, and links |
+| [Engineering baseline reference](bootstrap-template-reference.md) | Preserved operating and governance guidance inherited from the repository template; not the product definition |
 | [Product overview](product-overview.md) | Problem hypotheses, users, value, principles, and success hypotheses |
 | [Capability scope](capability-scope.md) | Candidate capabilities, explicit exclusions, and maturity |
 | [Key user journeys](user-journeys.md) | Illustrative journeys for new hires, managers, mentors, and people operations |
