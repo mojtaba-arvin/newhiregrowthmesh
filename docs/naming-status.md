@@ -6,7 +6,7 @@
 
 ## Status
 
-<badge>Provisional</badge>
+**Status: provisional.**
 
 No final name, trademark clearance, domain availability, or brand identity has been approved.
 
