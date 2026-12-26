@@ -47,3 +47,14 @@ The product definition is intentionally exploratory. The documents describe the 
 ## Feedback and discovery
 
 The next useful evidence is direct feedback from recent hires, managers, mentors, and people-operations teams about where onboarding breaks down, what context is difficult to find, which activities are genuinely role-specific, and how progress should be discussed without turning it into employee surveillance.
+
+
+## Engineering governance and repository baseline
+
+This repository retains its inherited engineering policies, automated checks, and repository-operating guidance. The preserved baseline documentation is available in the [engineering reference](docs/bootstrap-template-reference.md); it is distinct from this product's identity and product scope.
+
+- [Agent operating instructions](AGENTS.md) and the [public Skill catalog](.agents/skills/README.md).
+- [Gateway operation routing](docs/gateway-operation-routing.md) for privileged GitHub operations and branch lifecycle actions.
+- [Pending Work recovery and Auto-merge lifecycle](docs/architecture/pending-work-recovery.md) for repository-owned work-state rules.
+
+Privileged GitHub operations use the configured Gateway's Issue Inbox. A dedicated Gateway tool is not required: requests are submitted and read through the authenticated GitHub integration. If a direct connector action is missing, that is not a tooling blocker; route the operation through Gateway when the catalog and permissions allow it.
